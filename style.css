@@ -1,0 +1,93 @@
+/* Desktop view */
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color:  hsl(30, 38%, 92%);
+}
+/* Styling for the general body */
+.product{
+    display: flex;
+    flex-direction: row;
+    border-radius: 40px;
+    margin: 25rem;
+    overflow: hidden;
+
+}
+
+.text{
+    text-align: left;
+    padding: 20px;
+    background-color:  hsl(0, 0%, 100%);
+
+}
+
+.image{
+    width: 600px;
+}
+/* Styling for body content */
+.fraunces{
+    color:  hsl(228, 12%, 48%);
+   font-family: 'Montserrat', sans-serif;
+   font-weight: 500px;
+   font-size: 20px;
+}
+.graph{
+    margin-top: 60px;
+    padding: 40px;
+}
+
+.PER{
+    margin-bottom: 40px;
+}
+
+.title{
+    margin-bottom: 90px;
+}
+
+.mont{
+    font-family: 'Fraunces', sans-serif;
+    font-weight: 700;
+    font-size: 70px;
+}
+#mon{
+   color: hsl(158, 36%, 37%);
+}
+
+.button{
+    font-size: 20px;
+    border-radius: 10px;
+    background-color:  hsl(158, 42%, 18%);
+    color:  hsl(0, 0%, 100%);
+    padding: 25px;
+    width: 450px;
+}
+
+.money{
+    display: flex;
+    align-items: center;
+    margin-top: 20%;
+}
+
+/* Styling for the footer */
+footer{
+    background-color: hsl(0, 0%, 100%);
+    position: relative;
+    margin-top: -10px;
+}
+/* Phone view */
+@media screen and (max-width: 600px) {
+    .product{
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        height: 450px;
+    }
+
+    .image{
+        font-size: 300px;
+    }
+}
